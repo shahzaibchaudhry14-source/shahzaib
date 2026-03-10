@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shahzaib Enterprises</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f2f2f2;
+}
+
+header{
+background:#131921;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h2{
+margin:0;
+}
+
+.search{
+width:40%;
+padding:8px;
+}
+
+nav{
+background:#232f3e;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:20px;
+}
+
+.card{
+background:white;
+width:220px;
+margin:15px;
+padding:15px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+}
+
+button{
+background:#ff9900;
+border:none;
+padding:10px;
+width:100%;
+cursor:pointer;
+}
+
+.whatsapp{
+background:green;
+color:white;
+padding:12px;
+position:fixed;
+bottom:20px;
+right:20px;
+border-radius:50px;
+}
+
+footer{
+background:#131921;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>Shahzaib Enterprises</h2>
+
+<input class="search" placeholder="Search products...">
+
+</header>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Contact</a>
+
+</nav>
+
+<section class="products">
+
+<div class="card">
+
+<img src="shoe1.jpg">
+
+<h3>Running Shoes</h3>
+
+<p>2500 PKR</p>
+
+<button>Add To Cart</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="shoe2.jpg">
+
+<h3>Casual Shoes</h3>
+
+<p>2200 PKR</p>
+
+<button>Add To Cart</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="shoe3.jpg">
+
+<h3>Sports Shoes</h3>
+
+<p>3000 PKR</p>
+
+<button>Add To Cart</button>
+
+</div>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/923434352038">Order</a>
+
+<footer>
+
+<p>© Shahzaib Enterprises</p>
+
+</footer>
+
+</body>
+</html>

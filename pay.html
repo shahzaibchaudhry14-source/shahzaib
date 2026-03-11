@@ -74,8 +74,30 @@ let link = "lightning:" + address + "?amount=" + amount;
 window.location.href = link;
 
 }
+<button onclick="pay()">Pay with Cash App BTC ⚡</button>
 
+<script>
+function pay(){
+
+let amount = document.getElementById("amount").value;
+
+let address = "haltingketchup12@walletofsatoshi.com";
+
+/* Lightning link */
+let lightningLink = "lightning:" + address + "?amount=" + amount;
+
+/* Try opening Cash App first */
+window.location.href = "https://cash.app/";
+
+/* Then fallback to Lightning */
+setTimeout(function(){
+window.location.href = lightningLink;
+},1500);
+
+}
+</script>
 </script>
 
 </body>
+
 </html>
